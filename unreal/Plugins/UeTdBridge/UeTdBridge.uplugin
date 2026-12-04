@@ -1,0 +1,8 @@
+{
+  "FileVersion": 3,
+  "VersionName": "0.1",
+  "FriendlyName": "UeTdBridge",
+  "Description": "Envia transforms y eventos a TouchDesigner por OSC",
+  "Modules": [{ "Name": "UeTdBridge", "Type": "Runtime", "LoadingPhase": "Default" }],
+  "Plugins": [{ "Name": "OSC", "Enabled": true }]
+}
