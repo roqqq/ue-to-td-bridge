@@ -1,5 +1,9 @@
 # ue-to-td-bridge
 
+![Projection mapping](docs/demo.png)
+
+*Imagen ilustrativa de mapeo (foto propia con gráficos agregados), no es una salida del puente. El LiDAR y el blob tracking son externos y no están incluidos.*
+
 Puente liviano de Unreal Engine a TouchDesigner por OSC (UDP, puerto 7001).
 Ejemplo incluido: piso proyectado (un punto sigue al actor y destella con cada evento).
 
